@@ -1,0 +1,94 @@
+/* Full screen background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0a1f44, #123a7a, #1e4fa3);
+  min-height: 100vh;
+
+  /* CENTER EVERYTHING */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main App Card */
+.app {
+  width: 420px;
+  background: white; /* MAIN CONTENT WHITE */
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #123a7a;
+  margin-bottom: 20px;
+}
+
+/* Input Section */
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #123a7a;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #0a1f44;
+}
+
+/* Task List */
+.task-list {
+  margin-top: 20px;
+  padding: 0;
+}
+
+/* Task Item */
+.task {
+  list-style: none;
+  background: #f2f5f9;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task.done span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+/* Action buttons */
+.actions button {
+  margin-left: 5px;
+  background: #1e4fa3;
+}
+
